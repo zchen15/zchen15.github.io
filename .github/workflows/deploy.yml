@@ -2,9 +2,8 @@ name: Build and deploy Sphinx site
 
 on:
   push:
-    # zc/dev is the active development branch; main is included so the
-    # workflow keeps working after the branch is merged into main.
     branches:
+      - main
       - zc/dev
   workflow_dispatch:
 
