@@ -7,6 +7,7 @@
 # -- Project information -----------------------------------------------------
 project = 'zchen15.github.io'
 author = 'Zhewei Chen'
+copyright = '2026, Zhewei Chen'
 release = '2026'
 version = '2026'
 
