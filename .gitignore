@@ -6,13 +6,6 @@ __pycache__/
 # C extensions
 *.so
 
-# data file
-npbop.json
-*.spec
-*.log
-debug/
-nupack*/
-
 # Distribution / packaging
 .Python
 build/
