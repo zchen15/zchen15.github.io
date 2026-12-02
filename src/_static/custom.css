@@ -1,0 +1,35 @@
+/* Author name under the headshot */
+.author-name {
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 24px;
+}
+
+/* Row of social icon links, centered at the bottom */
+p:has(a[href*="github.com"] img),
+p:has(a[href*="linkedin.com"] img) {
+    text-align: center;
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+p:has(a[href*="github.com"] img) img,
+p:has(a[href*="linkedin.com"] img) img {
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+    margin: 0 6px;
+}
+
+/* Base typography: 12pt overall */
+html {
+    font-size: 12pt;
+}
+
+body {
+    font-size: 12pt;
+}
+
+p {
+    font-size: 12pt;
+}
